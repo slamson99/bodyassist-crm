@@ -4,7 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
-import { PlusCircle, Clock, MapPin, ShoppingBag, AlertCircle, ChevronRight, User, Trash2 } from "lucide-react";
+import { PlusCircle, Clock, MapPin, ShoppingBag, AlertCircle, ChevronRight, User, Trash2, type LucideIcon } from "lucide-react";
 import { Visit, CustomerStats } from "@/types";
 import { getVisits } from "@/lib/storage";
 import { formatDistanceToNow, addMonths, isBefore } from "date-fns";
@@ -216,7 +216,7 @@ export default function Home() {
     );
   };
 
-  const renderCategoryBlock = (list: CustomerStats[], label: string, bgClass: string, textClass: string, Icon: any) => {
+  const renderCategoryBlock = (list: CustomerStats[], label: string, bgClass: string, textClass: string, Icon: LucideIcon) => {
     return (
       <div>
         <div className={`flex items-center gap-2 text-xs font-bold uppercase tracking-wider ${textClass} mb-2`}>

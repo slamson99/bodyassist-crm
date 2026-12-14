@@ -413,7 +413,7 @@ export default function CustomerDetailsPage() {
 
                                     {visit.notes && (
                                         <div className="text-xs text-slate-500 italic border-l-2 border-slate-200 pl-2">
-                                            "{visit.notes}"
+                                            &ldquo;{visit.notes}&rdquo;
                                         </div>
                                     )}
 

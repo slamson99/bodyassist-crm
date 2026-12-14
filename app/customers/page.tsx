@@ -95,7 +95,7 @@ export default function CustomersPage() {
                 // Pass user.areaCode and current userFilter
                 const { success, data, users } = await getCustomerStatsAction(user?.areaCode || "", userFilter);
 
-                let currentStats = success && data ? data : [];
+                const currentStats = success && data ? data : [];
                 if (users) {
                     setAvailableUsers(users.sort());
                 }

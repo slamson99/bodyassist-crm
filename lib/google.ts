@@ -201,12 +201,12 @@ async function fetchVisitsRaw(): Promise<Visit[]> {
             orderDetails: row[6] || undefined,
             photoUrls: row[7] ? row[7].split(", ").filter(Boolean) : undefined,
             notes: row[8] || "",
-            leadRating: (row[9] as any) || undefined,
+            leadRating: (row[9] as Visit["leadRating"]) || undefined,
             areaCode: row[10] || undefined,
             user: row[11] || undefined,
             bestDays: row[12] ? row[12].split(", ") : [],
             customerComments: row[13] || undefined,
-            frequency: (row[14] as any) || undefined,
+            frequency: (row[14] as Visit["frequency"]) || undefined,
         })).filter(v => v.id !== "ID" && v.id !== "id");
     } catch (error) {
         console.error("Error fetching from sheets:", error);

@@ -587,7 +587,7 @@ function NewVisitContent() {
                                     <button
                                         key={rating}
                                         type="button"
-                                        onClick={() => setFormData({ ...formData, leadRating: rating as any })}
+                                        onClick={() => setFormData({ ...formData, leadRating: rating as LeadRating })}
                                         className={`py-3 px-4 rounded-xl font-medium text-sm transition-all ${
                                             formData.leadRating === rating
                                                 ? 'bg-blue-600 text-white shadow-md'

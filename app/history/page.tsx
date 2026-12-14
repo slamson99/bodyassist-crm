@@ -68,7 +68,7 @@ export default function HistoryPage() {
                                                 )}
                                                 {visit.notes && (
                                                     <div className="truncate flex-1 max-w-[150px]">
-                                                        "{visit.notes}"
+                                                        &ldquo;{visit.notes}&rdquo;
                                                     </div>
                                                 )}
                                             </div>
